@@ -219,7 +219,6 @@ class MonthlySplit(BaseCrossValidator):
         idx_test : ndarray
             The testing set indices for that split.
         """
-
         dates = self._get_dates(X)
         months = dates.dt.to_period("M")
         unique_months = np.sort(months.unique())
